@@ -1,0 +1,1 @@
+n1 = int(input("Ingrese el número: "))
